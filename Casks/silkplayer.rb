@@ -1,6 +1,6 @@
 cask "silkplayer" do
-  version "2.5.0"
-  sha256 "b46f92dcee554c72115b2bdb9e1df407d033ed15e263d41dc4c8858f5f9aef28"
+  version "2.6.0"
+  sha256 "28b60911a33bba009a951546d79d4ea38ec16e5fdfeb1dd5df850153a9990307"
 
   url "https://github.com/meowvia/SilkPlayer/releases/download/#{version}/SilkPlayer-#{version}-universal.dmg"
   name "SilkPlayer"
